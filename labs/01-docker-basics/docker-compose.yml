@@ -1,0 +1,10 @@
+services:
+  web:
+    build: .
+    ports:
+      - "5000:5000"
+    environment:
+      - NAME=Nate
+    # Uncomment the next two lines if you want to mount local code for live changes
+    # volumes:
+    #   - ./app:/app
