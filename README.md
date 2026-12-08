@@ -16,7 +16,7 @@ This repository is structured as a monorepo so recruiters and others can quickly
 
 | # | Lab | Description | Status |
 |---|-----|-------------|--------|
-| 01 | Docker Basics | Building images, running containers, Docker Compose | Planned |
+| 01 | Docker Basics | Building images, running containers, Docker Compose | **Ready** |
 | 02 | Kubernetes Intro | Deploying apps with Deployments, Services, and basic YAML | Planned |
 | 03 | GitHub Actions CI/CD | Building a simple pipeline for build, test, and deploy | Planned |
 | 04 | Terraform Fundamentals | Provisioning infrastructure as code | Planned |
